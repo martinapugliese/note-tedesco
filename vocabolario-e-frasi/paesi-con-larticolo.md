@@ -2,7 +2,7 @@
 icon: earth-africa
 ---
 
-# Paesi con l'articolo TODO
+# Paesi con l'articolo
 
 La maggior parte dei paesi (nazioni) in tedesco è neutra e si esprime senza articolo ("_Italien ist sehr schön_"), ma alcuni vogliono l'articolo. Di questi, quelli che si esprimono al singolare hanno un genere definito. Facciamo alcuni esempi (la lista non è esaustiva):
 
@@ -15,7 +15,7 @@ La maggior parte dei paesi (nazioni) in tedesco è neutra e si esprime senza art
 | die Deutsche Demokratische Republik (die DDR) | femminile |
 | die Bahamas                                   | femminile |
 
-Alcuni poi si esprimono al plurale perché sono collezioni di stati o entità: die USA, die Seychellen, ...
+Alcuni poi si esprimono al plurale perché sono collezioni di stati o entità: _die USA (die Vereinigten Staaten), die Seychellen, ..._
 
 
 

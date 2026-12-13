@@ -1,6 +1,6 @@
 # Verbi forti (starke Verben)
 
-I verbi cosiddetti "forti" sono quelli che:
+I verbi cosiddetti "forti" sono quelli irregolari, cioè che:
 
 * in coniugazione cambiano la vocale della radice nel passaggio da Infinitiv e Präsens al Präteritum e poi al Partizip II - questo processo si chiama **Ablaut**<sup>1</sup>, si deve al proto-indoeuropeo<sup>2</sup> e segue 7 classi<sup>3</sup>
 * usano il suffisso _**-en**_ nel Partizip II

@@ -4,7 +4,7 @@ I verbi "deboli" sono quelli regolari, che cioè in coniugazione:
 
 * non cambiano la vocale della radice ("_der Stamm"_) dal
 * finiscono in _**-te**_ alla I e III persona singolare del Präteritum
-* formano il Partizip II  con _**-t**_
+* formano il Partizip II con _prefisso **ge-** e_ _suffisso **-t**_
 
 ### Esempi
 

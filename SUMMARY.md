@@ -32,6 +32,8 @@
 * [Verbi deboli (schwache Verben)](verbi/verbi-deboli-schwache-verben.md)
 * [Verbi riflessivi (Reflexive Verben)](verbi/verbi-riflessivi-reflexive-verben.md)
 * [Konjunktiv II TODO](verbi/konjunktiv-ii-todo.md)
+* [Verbi con prefisso (Verben mit Präfix)](verbi/verbi-con-prefisso-verben-mit-prafix/README.md)
+  * [Verbi separabili o non separabili con stesso prefisso](verbi/verbi-con-prefisso-verben-mit-prafix/verbi-separabili-o-non-separabili-con-stesso-prefisso.md)
 
 ## Pronomi
 
