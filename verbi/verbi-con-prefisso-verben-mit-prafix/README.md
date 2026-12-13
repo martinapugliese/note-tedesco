@@ -38,7 +38,7 @@ Questi sono prefissi che non esistono come parole a se stanti e nel parlato non 
 
 ## Prefissi separabili o non separabili
 
-Esiste una classe di prefissi che si usano in forma separabile o non separabile a secona del verbo. Sono questi:
+Esiste una classe di prefissi che si usano in forma separabile o non separabile a seconda del verbo. Sono questi:
 
 _durch-, hinter-, über-, um-, unter-, wider-, wieder-_
 
